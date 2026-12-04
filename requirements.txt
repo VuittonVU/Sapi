@@ -1,0 +1,10 @@
+# Dependensi notebook demo dan evaluasi final.
+# Gunakan PyTorch bawaan runtime Colab untuk GPU.
+ultralytics==8.4.201
+torch
+numpy
+opencv-python
+pandas
+Pillow
+PyYAML
+ipython

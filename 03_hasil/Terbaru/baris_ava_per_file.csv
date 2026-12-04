@@ -1,0 +1,4 @@
+﻿file,valid,invalid
+annotations/ava_test_v2.1.csv,7514,8
+annotations/ava_train_v2.1.csv,34055,47
+annotations/ava_val_v2.1.csv,3757,4

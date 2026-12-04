@@ -1,0 +1,25 @@
+# Python dan Jupyter
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# Kredensial dan konfigurasi lokal
+.env
+.env.*
+!.env.example
+
+# Bobot model, arsip data, dan keluaran training lokal
+*.pt
+*.pth
+*.zip
+/runs/
+/training_cbvd5_stage03/
+/training_cbvd5_oversampling/
+/data/raw/
+/data/processed/
+/demo_sapi_*/
+
+# Berkas sistem
+.DS_Store
+Thumbs.db

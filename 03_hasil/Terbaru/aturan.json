@@ -1,0 +1,34 @@
+{
+  "manifest": "E:\\CBVD5_Relabel\\pencocokan\\20261128_162828_814113\\manifest_kandidat.csv",
+  "manifest_sha256": "87e71f9cc891e3f5a694ac9d5a6c6ddf442664c67e8b47c184daf48d94ec8295",
+  "seed": 42,
+  "ratios": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "class_ids": {
+    "0": "feeding",
+    "1": "drinking",
+    "2": "standing",
+    "3": "lying"
+  },
+  "source_labels": {
+    "1": "standing",
+    "2": "lying",
+    "3": "feeding",
+    "4": "drinking",
+    "5": "rumination"
+  },
+  "activity_priority": "exact_xyxy",
+  "source_coordinate_format": "normalized xyxy",
+  "duplicate_iou": 0.98,
+  "conflict_iou": 0.7,
+  "video_enabled": true,
+  "timestamp_offset_s": 0.0,
+  "video_max_mae": 5.0,
+  "video_min_texture": 10.0,
+  "export_enabled": true,
+  "empty_policy": "hold",
+  "group_policy": "explicit_with_evidence"
+}

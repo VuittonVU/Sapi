@@ -1,0 +1,20 @@
+{
+  "export": true,
+  "replay": false,
+  "total_gambar": 5322,
+  "status": {
+    "siap_split": 3198,
+    "belum_berlabel": 2123,
+    "audit": 1
+  },
+  "gambar_per_alasan": {
+    "ada_kotak_sumber_invalid": 1,
+    "kelompok_rekaman_belum_ditentukan": 1200,
+    "tanpa_anotasi_sumber": 2123
+  },
+  "gambar_dengan_prioritas_aktivitas": 1767,
+  "kotak_postur_dihapus": 6433,
+  "antrean_audit": 2124,
+  "video_dengan_kelompok": 687,
+  "video_tanpa_kelompok": 200
+}
