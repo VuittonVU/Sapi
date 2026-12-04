@@ -1,0 +1,27 @@
+{
+  "split": "test",
+  "jumlah_gambar": 382,
+  "imgsz": 1280,
+  "batch": 1,
+  "conf": 0.001,
+  "nms_iou": 0.7,
+  "max_det": 300,
+  "half": false,
+  "ap_iou": "0.50:0.05:0.95",
+  "gpu": "Tesla T4",
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "ultralytics": "8.4.201",
+  "dataset": "/content/drive/MyDrive/Sapi_ComputerVision/cbvd5_preprocessed_yolo.zip",
+  "checkpoints": {
+    "YOLOv8s": {
+      "path": "/content/drive/MyDrive/Sapi_ComputerVision/training_cbvd5_stage03/yolov8s_1280_20261128_153830_758351/weights/best.pt",
+      "sha256": "fbe6ea8caa7cc646fabd5665374d17d28dcb8e87a333576275b084d423bbaafb"
+    },
+    "YOLOv8m": {
+      "path": "/content/drive/MyDrive/Sapi_ComputerVision/training_cbvd5_stage03/yolov8m_1280_20261129_015142_687482/weights/best.pt",
+      "sha256": "3160c1a2c5dcd7619eab20229e7eda19be7af51ec46954b1a3e9ec98d9c0ab6a"
+    }
+  }
+}

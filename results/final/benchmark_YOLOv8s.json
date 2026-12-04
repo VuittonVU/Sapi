@@ -1,0 +1,12 @@
+{
+  "model": "YOLOv8s",
+  "frames": 96,
+  "pipeline_p50_ms": 27.16091350001193,
+  "pipeline_p95_ms": 29.42549625002755,
+  "pipeline_samples_per_s": 36.95917513422742,
+  "inferensi_rerata_ms": 17.44849267708659,
+  "peak_allocated_mib": 155.17431640625,
+  "peak_reserved_mib": 196.0,
+  "parameter_checkpoint": 11137148,
+  "ukuran_checkpoint_mib": 21.53696632385254
+}
